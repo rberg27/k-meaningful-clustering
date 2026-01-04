@@ -1,0 +1,67 @@
+version: '3.8'
+
+services:
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: k-clustering-backend
+    ports:
+      - "8000:8000"
+    environment:
+      - ENVIRONMENT=development
+      - PORT=8000
+      - OPENAI_API_KEY=${OPENAI_API_KEY:-}
+    volumes:
+      # Mount source code for hot-reload in development
+      - ./backend:/app
+      - /app/venv  # Prevent overwriting venv
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s
+    networks:
+      - k-clustering-network
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+      args:
+        - VITE_API_URL=http://localhost:8000
+    container_name: k-clustering-frontend
+    ports:
+      - "3004:80"
+    depends_on:
+      backend:
+        condition: service_healthy
+    restart: unless-stopped
+    networks:
+      - k-clustering-network
+
+  # Uncomment this when you're ready to add database persistence
+  # database:
+  #   image: postgres:15-alpine
+  #   container_name: k-clustering-db
+  #   environment:
+  #     - POSTGRES_USER=clustering
+  #     - POSTGRES_PASSWORD=clustering_password
+  #     - POSTGRES_DB=clustering_db
+  #   ports:
+  #     - "5432:5432"
+  #   volumes:
+  #     - postgres_data:/var/lib/postgresql/data
+  #   restart: unless-stopped
+  #   networks:
+  #     - k-clustering-network
+
+networks:
+  k-clustering-network:
+    driver: bridge
+
+# Uncomment when adding database
+# volumes:
+#   postgres_data:
