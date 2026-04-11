@@ -5,7 +5,7 @@
 
 .app-header {
   text-align: center;
-  color: white;
+  color: #1c1a17;
   margin-bottom: 3rem;
 }
 
@@ -44,7 +44,7 @@
 }
 
 .button-primary {
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background: #990000;
   color: white;
 }
 
@@ -79,7 +79,7 @@
 
 .input:focus {
   outline: none;
-  border-color: #667eea;
+  border-color: #990000;
 }
 
 .form-group {
@@ -114,7 +114,7 @@
 .loading {
   text-align: center;
   padding: 2rem;
-  color: #667eea;
+  color: #990000;
   font-size: 1.2rem;
 }
 

@@ -102,7 +102,8 @@ async def upload_excel(file: UploadFile = File(...)):
             raise HTTPException(status_code=400, detail="File must be Excel format (.xlsx or .xls)")
 
         contents = await file.read()
-        df = pd.read_excel(io.BytesIO(contents))
+        engine = 'openpyxl' if file.filename.endswith('.xlsx') else 'xlrd'
+        df = pd.read_excel(io.BytesIO(contents), engine=engine)
 
         # Analyze columns to suggest which are values vs demographics
         numeric_cols = df.select_dtypes(include=[np.number]).columns.tolist()

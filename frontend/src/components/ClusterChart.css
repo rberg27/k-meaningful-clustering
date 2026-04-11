@@ -21,7 +21,7 @@
 
 .custom-tooltip {
   background: white;
-  border: 2px solid #667eea;
+  border: 2px solid #990000;
   border-radius: 8px;
   padding: 0.75rem;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
@@ -29,7 +29,7 @@
 
 .tooltip-cluster {
   font-weight: 600;
-  color: #667eea;
+  color: #990000;
   margin: 0 0 0.5rem 0;
   font-size: 0.9rem;
 }
@@ -48,7 +48,7 @@
 }
 
 .chart-legend-info h4 {
-  color: #667eea;
+  color: #990000;
   margin-bottom: 1rem;
   font-size: 1.1rem;
 }

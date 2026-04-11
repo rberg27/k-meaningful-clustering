@@ -43,7 +43,7 @@
 
 .cluster-header {
   padding: 1.5rem;
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background: #990000;
   color: white;
   display: flex;
   justify-content: space-between;
@@ -136,7 +136,7 @@
 }
 
 .demographic-value .count {
-  background: #667eea;
+  background: #990000;
   color: white;
   padding: 0.125rem 0.5rem;
   border-radius: 12px;
@@ -167,7 +167,7 @@
 }
 
 .cluster-item:hover {
-  border-color: #667eea;
+  border-color: #990000;
   box-shadow: 0 2px 8px rgba(102, 126, 234, 0.2);
 }
 
@@ -193,14 +193,14 @@
 
 .item-index {
   font-weight: 600;
-  color: #667eea;
+  color: #990000;
   flex-grow: 1;
 }
 
 .membership-toggle {
   background: #f0f4ff;
-  border: 1px solid #667eea;
-  color: #667eea;
+  border: 1px solid #990000;
+  color: #990000;
   padding: 0.25rem 0.5rem;
   border-radius: 4px;
   font-size: 0.75rem;
@@ -213,7 +213,7 @@
 }
 
 .membership-toggle:hover {
-  background: #667eea;
+  background: #990000;
   color: white;
 }
 
@@ -310,7 +310,7 @@
 }
 
 .item-demographic {
-  background: #667eea;
+  background: #990000;
   color: white;
   padding: 0.25rem 0.75rem;
   border-radius: 12px;
@@ -361,7 +361,7 @@
 }
 
 .cluster-summary-table th {
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background: #990000;
   color: white;
   padding: 1rem;
   text-align: left;
@@ -382,7 +382,7 @@
 }
 
 .cluster-size-badge {
-  background: #667eea;
+  background: #990000;
   color: white;
   padding: 0.25rem 0.75rem;
   border-radius: 20px;
@@ -419,7 +419,7 @@
 
 .demo-key {
   font-weight: 600;
-  color: #667eea;
+  color: #990000;
   margin-right: 0.5rem;
 }
 
@@ -435,7 +435,7 @@
 }
 
 .demo-category h4 {
-  color: #667eea;
+  color: #990000;
   margin-bottom: 1rem;
   font-size: 1.1rem;
   text-transform: uppercase;
@@ -489,12 +489,12 @@
 .demographics-table td:last-child {
   background: #f8f9fa;
   font-weight: 600;
-  color: #667eea;
+  color: #990000;
 }
 
 .fuzzy-indicator {
   font-size: 0.85rem;
-  color: #667eea;
+  color: #990000;
   font-weight: 500;
   margin-left: 0.5rem;
 }
@@ -509,7 +509,7 @@
 }
 
 .demographics-table td.primary-cluster .fuzzy-percentage {
-  color: #667eea;
+  color: #990000;
   font-weight: 700;
 }
 

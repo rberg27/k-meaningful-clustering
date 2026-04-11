@@ -37,3 +37,8 @@ Thumbs.db
 !package.json
 !railway.json
 !tsconfig.json
+!frontend/public/sample-clustered.json
+
+# Tooling / local notes
+.claude/
+.superpowers/

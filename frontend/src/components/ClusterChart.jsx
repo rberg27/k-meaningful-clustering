@@ -1,17 +1,18 @@
 import { ScatterChart, Scatter, XAxis, YAxis, CartesianGrid, Tooltip, Legend, ResponsiveContainer, Cell } from 'recharts'
 import './ClusterChart.css'
 
+// Wharton cluster colors — Cluster 1: Red Lions, 2: Green Dragons, 3: Yellow Bees, 4: Orange Tigers
 const CLUSTER_COLORS = [
-  '#667eea', // Purple
-  '#f093fb', // Pink
-  '#4facfe', // Blue
-  '#43e97b', // Green
-  '#fa709a', // Red-Pink
-  '#feca57', // Yellow
-  '#48dbfb', // Cyan
-  '#ff9ff3', // Magenta
-  '#54a0ff', // Light Blue
-  '#00d2d3', // Teal
+  '#a90533', // Cluster 1 — Red
+  '#2e7d4f', // Cluster 2 — Green
+  '#d4a017', // Cluster 3 — Gold
+  '#e85d1f', // Cluster 4 — Orange
+  '#7b0000', // Cluster 5 — Deep Red (fallback)
+  '#4a6fa5', // Cluster 6 — Navy (fallback)
+  '#8a4f7d', // Cluster 7 — Plum (fallback)
+  '#5b7553', // Cluster 8 — Moss (fallback)
+  '#b8860b', // Cluster 9 — Dark gold (fallback)
+  '#cd5c5c', // Cluster 10 — Indian red (fallback)
 ]
 
 function ClusterChart({ clusterResult }) {
@@ -74,31 +75,27 @@ function ClusterChart({ clusterResult }) {
             stroke="#666"
           />
           <Tooltip content={<CustomTooltip />} cursor={{ strokeDasharray: '3 3' }} />
-          <Legend
-            verticalAlign="top"
-            height={36}
-            formatter={(value, entry) => {
-              const clusterId = typeof value === 'number' ? value : parseInt(value)
-              return `Cluster ${clusterId + 1}`
-            }}
-          />
+          <Legend verticalAlign="top" height={36} />
 
-          {Object.entries(clusterGroups).map(([clusterId, points]) => (
-            <Scatter
-              key={clusterId}
-              name={parseInt(clusterId)}
-              data={points}
-              fill={CLUSTER_COLORS[parseInt(clusterId) % CLUSTER_COLORS.length]}
-            >
-              {points.map((entry, index) => (
-                <Cell
-                  key={`cell-${index}`}
-                  fill={CLUSTER_COLORS[parseInt(clusterId) % CLUSTER_COLORS.length]}
-                  fillOpacity={0.7}
-                />
-              ))}
-            </Scatter>
-          ))}
+          {Object.entries(clusterGroups).map(([clusterId, points]) => {
+            const cid = parseInt(clusterId)
+            return (
+              <Scatter
+                key={clusterId}
+                name={`Cluster ${cid + 1}`}
+                data={points}
+                fill={CLUSTER_COLORS[cid % CLUSTER_COLORS.length]}
+              >
+                {points.map((entry, index) => (
+                  <Cell
+                    key={`cell-${index}`}
+                    fill={CLUSTER_COLORS[cid % CLUSTER_COLORS.length]}
+                    fillOpacity={0.7}
+                  />
+                ))}
+              </Scatter>
+            )
+          })}
         </ScatterChart>
       </ResponsiveContainer>
 

@@ -93,14 +93,14 @@
 .passcode-box code {
   flex: 1;
   font-size: 1.1rem;
-  color: #667eea;
+  color: #990000;
   font-weight: 600;
   word-break: break-all;
 }
 
 .copy-btn {
   padding: 0.5rem 1rem;
-  background: #667eea;
+  background: #990000;
   color: white;
   border: none;
   border-radius: 6px;
