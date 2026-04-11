@@ -337,7 +337,7 @@ function FullTool({ optionA, optionB }) {
   )
 }
 
-function Close({ onEnterTool }) {
+function Close() {
   return (
     <section className="close-section">
       <div className="eyebrow">Next step</div>
@@ -351,9 +351,12 @@ function Close({ onEnterTool }) {
           Wharton has built its brand on.
         </p>
       </div>
-      <button className="close-cta" onClick={onEnterTool}>
-        Try it with real data
-      </button>
+      <a
+        className="close-cta"
+        href="mailto:rmb1@wharton.upenn.edu?subject=K-Meaningful%20Clustering%20%E2%80%94%20Let%27s%20explore%20what%27s%20possible"
+      >
+        Let's explore what's possible
+      </a>
 
       <div className="close-note">
         <p>
@@ -420,7 +423,7 @@ function LandingPage({ onEnterTool }) {
         </>
       )}
 
-      <Close onEnterTool={onEnterTool} />
+      <Close />
     </div>
   )
 }
