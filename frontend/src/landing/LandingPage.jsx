@@ -358,14 +358,6 @@ function Close() {
         Let's explore what's possible
       </a>
 
-      <div className="close-note">
-        <p>
-          A better first conversation is cheaper than any other intervention Wharton could make.
-          The data already exists. The clusters already exist. This is a one-step addition
-          to Pre-Term, not a new program.
-        </p>
-      </div>
-
       <div className="close-footer">
         <div>K-Meaningful Clustering &middot; A proof of concept</div>
         <div className="fine-print">
