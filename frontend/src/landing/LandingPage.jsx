@@ -60,7 +60,9 @@ function Hero({ onEnterTool }) {
       </p>
 
       <h1>
-        How do we do more of <span className="accent">that from Day&nbsp;1?</span>
+        How can we use <span className="accent">AI</span> to create{' '}
+        <span className="accent">deeper connection</span> from{' '}
+        <span className="accent">Day&nbsp;1</span> ?
       </h1>
 
       <p className="lede">
@@ -151,7 +153,7 @@ function Idea() {
             <h3>Give each cluster an identity</h3>
             <p>
               Layer a values-based personality on top of the existing clusters.
-              Something worth claiming from day one.
+              Something worth claiming from day one through graduation and beyond.
             </p>
           </div>
         </div>
@@ -337,6 +339,40 @@ function FullTool({ optionA, optionB }) {
   )
 }
 
+function AiceBreakers() {
+  return (
+    <section className="aice-section">
+      <div className="aice-inner">
+        <div className="eyebrow"><span className="accent">AI</span>ce Breakers</div>
+        <h2>
+          "Dogfood" <span className="accent">AI</span> Thought-Leadership
+        </h2>
+        <div className="aice-body">
+          <p>
+            In the tech industry, "dogfooding" means using your own product on yourself
+            before asking anyone else to. Microsoft runs on Windows. Google uses Gmail.
+            The idea is simple: if you believe in what you're building, use it yourself first.
+          </p>
+          <p>
+            For Wharton to be <em>the</em> AI school, Wharton should dogfood its AI
+            thought-leadership. How is Wharton adopting AI to maximize the Wharton
+            experience? K-Meaningful Clustering is one answer.
+          </p>
+          <p>
+            It's an example of what we're calling an <strong><span className="accent">AI</span>ce
+            Breaker</strong>: using AI to surface unexpected connections in large groups.
+            Poll a crowd on what excites them about their work, what brings them satisfaction,
+            or what they value. Cluster the responses. Give each group a personality.
+            It's the physical manifestation of a BuzzFeed quiz, a way to help corporations,
+            conferences, and cohorts get a quick sense of who's in the room and create
+            faster connection when people don't have time to meet everyone.
+          </p>
+        </div>
+      </div>
+    </section>
+  )
+}
+
 function Close() {
   return (
     <section className="close-section">
@@ -393,6 +429,7 @@ function LandingPage({ onEnterTool }) {
       <Scene />
       <Proof />
       <Idea />
+      <AiceBreakers />
       <Pipelines />
 
       {error && (

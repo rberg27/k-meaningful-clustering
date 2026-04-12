@@ -961,6 +961,49 @@
   }
 }
 
+/* ---------- AIce Breakers ---------- */
+.aice-section {
+  background: var(--cream-deep);
+  padding: 6rem 0;
+}
+
+.aice-inner {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.aice-inner h2 {
+  font-size: clamp(1.8rem, 3.4vw, 2.6rem);
+  margin: 0 0 2rem;
+  max-width: 28ch;
+  line-height: 1.15;
+}
+
+.aice-inner h2 .accent,
+.aice-inner .eyebrow .accent,
+.aice-body .accent {
+  color: var(--wharton-red);
+  font-style: normal;
+}
+
+.aice-body p {
+  font-size: 1.08rem;
+  color: var(--ink-soft);
+  line-height: 1.6;
+  margin: 0 0 1.25rem;
+  max-width: 42rem;
+}
+
+.aice-body p:last-child {
+  margin-bottom: 0;
+}
+
+.aice-body strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
 /* ---------- Close ---------- */
 .close-section {
   min-height: 80vh;
